@@ -150,7 +150,7 @@ const DEFAULT_VIDEO_TESTIMONIALS = {
       statHeadline: 'Planche Press',
       statSubtext: 'age 22',
       desc: 'Restoring overhead movement quality and smooth press patterns through mobility-focused training.'
-    },
+    }
   ]
 };
 
